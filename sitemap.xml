@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.sweetdeo.store/</loc></url>
-  <url><loc>https://www.sweetdeo.store/journal/</loc></url>
+  <url><loc>https://www.sweetdeo.store/journal/</loc><lastmod>2026-08-18</lastmod></url>
   <url><loc>https://www.sweetdeo.store/journal/home-fermentation-starter-gear.html</loc></url>
   <url><loc>https://www.sweetdeo.store/journal/kombucha-home-guide.html</loc></url>
   <url><loc>https://www.sweetdeo.store/journal/prebiotics-fiber-guide.html</loc></url>
-  <url><loc>https://www.sweetdeo.store/journal/probiotics-alive-to-gut.html</loc></url>
+  <url><loc>https://www.sweetdeo.store/journal/probiotics-alive-to-gut.html</loc><lastmod>2026-08-14</lastmod></url>
+  <url><loc>https://www.sweetdeo.store/journal/blood-vessel-satellite-20260818.html</loc><lastmod>2026-08-18</lastmod></url>
+  <url><loc>https://www.sweetdeo.store/journal/blood-vessel-satellite-20260814.html</loc><lastmod>2026-08-14</lastmod></url>
+  <url><loc>https://www.sweetdeo.store/journal/blood-vessel-pillar-20260814.html</loc><lastmod>2026-08-14</lastmod></url>
 </urlset>

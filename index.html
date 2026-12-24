@@ -13,6 +13,9 @@
 <meta property="og:title" content="SWEETDEO · 발효를 데이터로 설계하는 푸드바이오">
 <meta property="og:description" content="발효·프로바이오틱스 R&D, AI 컴퓨팅 R&D, 특허, 글로벌 ODM — 한 회사 안에서.">
 <meta property="og:url" content="https://www.sweetdeo.store/">
+<meta property="og:image" content="https://www.sweetdeo.store/assets/og-home.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SWEETDEO — 발효에, 지능을 입힙니다">
 <meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -23,6 +26,9 @@
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"SWEETDEO","url":"https://www.sweetdeo.store/","inLanguage":["ko","en"],"publisher":{"@type":"Organization","name":"SWEETDEO"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "스윗드오는 어떤 회사인가요?", "acceptedAnswer": {"@type": "Answer", "text": "스윗드오는 미생물 발효를 데이터로 설계하는 푸드바이오 기업입니다. 균주·기질·공정의 결과를 실험 전에 예측하는 발효 R&D와 자사 제품, 글로벌 ODM을 함께 운영합니다."}}, {"@type": "Question", "name": "발효를 ‘예측한다’는 것은 무슨 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "미생물 군집이 주어진 먹이에서 어떤 대사물질을 만들지 컴퓨터로 먼저 계산하는 것입니다. 수백 개 후보를 시험할 가치가 있는 몇 개로 좁힌 뒤, 실험으로 검증합니다."}}, {"@type": "Question", "name": "어떤 제품을 판매하나요?", "acceptedAnswer": {"@type": "Answer", "text": "대표 제품은 ‘락토바이오 알로에비타’입니다. 알로에·비타민C·유산균을 한 포에 담은 스틱 제품으로, 3g × 14포 구성입니다."}}, {"@type": "Question", "name": "제품은 어디에서 살 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네이버 스마트스토어의 스윗드오 스토어(smartstore.naver.com/sweetdeo)에서 구매하실 수 있습니다."}}, {"@type": "Question", "name": "ODM이나 공동개발도 가능한가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 발효·프로바이오틱스 제품의 ODM과 공동개발 문의를 받고 있습니다. sweetdeo@sweetdeo.co.kr로 문의하시면 회사소개서와 기술 원페이저를 이메일로 보내드립니다."}}, {"@type": "Question", "name": "특허는 몇 건인가요?", "acceptedAnswer": {"@type": "Answer", "text": "특허는 모두 7건으로, 등록 2건과 출원 5건입니다. 상세 내용은 비밀유지계약(NDA) 체결 후 데이터룸에서 공유합니다."}}]}
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060709'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23E8642A' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23E8642A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -148,6 +154,14 @@
   .jcard h3{font-family:var(--fdisp);font-weight:600;font-size:18px;line-height:1.3;margin:12px 0 10px;letter-spacing:-.01em}
   .jcard p{font-size:14px;color:var(--muted);flex:1}
   .jcard .rd{font-family:var(--fmono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-top:16px}
+  .faq{margin-top:44px;border-top:1px solid var(--line);max-width:880px}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;padding:24px 44px 24px 0;position:relative;font-size:18px;font-weight:600;line-height:1.45}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:'+';position:absolute;right:6px;top:20px;font-size:24px;font-weight:400;color:var(--acc)}
+  .faq details[open] summary::after{content:'−'}
+  .faq summary:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+  .faq p{padding:0 44px 26px 0;color:var(--muted);font-size:16px;line-height:1.75}
   .ig-strip{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:22px;padding:24px 28px;border:1px solid var(--line);border-radius:16px;background:var(--bg2);flex-wrap:wrap}
   .ig-strip .h{font-family:var(--fdisp);font-weight:600;font-size:17px} .ig-strip .s{font-size:14px;color:var(--muted)}
 
@@ -391,6 +405,20 @@
   <div class="ig-strip reveal">
     <div><div class="h">@sweet_deo</div><div class="s" data-kr="발효·건강 인사이트를 인스타그램에서." data-en="Fermentation & health insights on Instagram.">발효·건강 인사이트를 인스타그램에서.</div></div>
     <div style="display:flex;gap:10px"><a class="btn" href="./journal/" data-kr="전체 글" data-en="All articles">전체 글</a><a class="btn acc" href="https://instagram.com/sweet_deo" target="_blank" rel="noopener">Instagram →</a></div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section class="sec" id="faq" style="padding-top:0"><div class="wrap">
+  <span class="kicker reveal">FAQ</span>
+  <h2 class="sh reveal" data-kr="자주 묻는 질문" data-en="Frequently asked questions">자주 묻는 질문</h2>
+  <div class="faq">
+    <details open><summary data-kr="스윗드오는 어떤 회사인가요?" data-en="What does SWEETDEO do?">스윗드오는 어떤 회사인가요?</summary><p data-kr="스윗드오는 미생물 발효를 데이터로 설계하는 푸드바이오 기업입니다. 균주·기질·공정의 결과를 실험 전에 예측하는 발효 R&amp;D와 자사 제품, 글로벌 ODM을 함께 운영합니다." data-en="SWEETDEO is a food-bio company that designs microbial fermentation with data. We combine fermentation R&amp;D that predicts strain, substrate and process outcomes before the lab with our own products and global ODM.">스윗드오는 미생물 발효를 데이터로 설계하는 푸드바이오 기업입니다. 균주·기질·공정의 결과를 실험 전에 예측하는 발효 R&amp;D와 자사 제품, 글로벌 ODM을 함께 운영합니다.</p></details>
+    <details><summary data-kr="발효를 ‘예측한다’는 것은 무슨 뜻인가요?" data-en="What does it mean to ‘predict’ fermentation?">발효를 ‘예측한다’는 것은 무슨 뜻인가요?</summary><p data-kr="미생물 군집이 주어진 먹이에서 어떤 대사물질을 만들지 컴퓨터로 먼저 계산하는 것입니다. 수백 개 후보를 시험할 가치가 있는 몇 개로 좁힌 뒤, 실험으로 검증합니다." data-en="We first compute which metabolites a microbial community will make from a given substrate. That narrows hundreds of candidates to the few worth testing, which we then validate in experiments.">미생물 군집이 주어진 먹이에서 어떤 대사물질을 만들지 컴퓨터로 먼저 계산하는 것입니다. 수백 개 후보를 시험할 가치가 있는 몇 개로 좁힌 뒤, 실험으로 검증합니다.</p></details>
+    <details><summary data-kr="어떤 제품을 판매하나요?" data-en="Which products do you sell?">어떤 제품을 판매하나요?</summary><p data-kr="대표 제품은 ‘락토바이오 알로에비타’입니다. 알로에·비타민C·유산균을 한 포에 담은 스틱 제품으로, 3g × 14포 구성입니다." data-en="Our main product is Lactobio Aloe Vita, a stick that combines aloe, vitamin C and probiotics. Each box has 14 sticks of 3 g.">대표 제품은 ‘락토바이오 알로에비타’입니다. 알로에·비타민C·유산균을 한 포에 담은 스틱 제품으로, 3g × 14포 구성입니다.</p></details>
+    <details><summary data-kr="제품은 어디에서 살 수 있나요?" data-en="Where can I buy your products?">제품은 어디에서 살 수 있나요?</summary><p data-kr="네이버 스마트스토어의 스윗드오 스토어(smartstore.naver.com/sweetdeo)에서 구매하실 수 있습니다." data-en="In Korea, you can buy them at the SWEETDEO store on Naver Smart Store (smartstore.naver.com/sweetdeo).">네이버 스마트스토어의 스윗드오 스토어(smartstore.naver.com/sweetdeo)에서 구매하실 수 있습니다.</p></details>
+    <details><summary data-kr="ODM이나 공동개발도 가능한가요?" data-en="Do you offer ODM or co-development?">ODM이나 공동개발도 가능한가요?</summary><p data-kr="네. 발효·프로바이오틱스 제품의 ODM과 공동개발 문의를 받고 있습니다. sweetdeo@sweetdeo.co.kr로 문의하시면 회사소개서와 기술 원페이저를 이메일로 보내드립니다." data-en="Yes. We take ODM and co-development inquiries for fermentation and probiotic products. Write to sweetdeo@sweetdeo.co.kr and we will email you the company deck and technology one-pager.">네. 발효·프로바이오틱스 제품의 ODM과 공동개발 문의를 받고 있습니다. sweetdeo@sweetdeo.co.kr로 문의하시면 회사소개서와 기술 원페이저를 이메일로 보내드립니다.</p></details>
+    <details><summary data-kr="특허는 몇 건인가요?" data-en="How many patents do you have?">특허는 몇 건인가요?</summary><p data-kr="특허는 모두 7건으로, 등록 2건과 출원 5건입니다. 상세 내용은 비밀유지계약(NDA) 체결 후 데이터룸에서 공유합니다." data-en="Seven in total: two granted and five pending. Details are shared in our data room under NDA.">특허는 모두 7건으로, 등록 2건과 출원 5건입니다. 상세 내용은 비밀유지계약(NDA) 체결 후 데이터룸에서 공유합니다.</p></details>
   </div>
 </div></section>
 
